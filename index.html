@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..500&family=Funnel+Sans:wght@300..600&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,16 +23,15 @@
     <h1><span>Rudolf</span> <span>Tseng</span></h1>
     <p>I’m a fluid systems engineer with the <a href="https://wisconsinspace.com/">Wisconsin Space Program</a> and an aerospace engineering student at <span class="nb">UW–Madison</span>. I work on the ground equipment that gets a rocket ready to launch.</p>
   </div>
+  <div class="pad current" id="now"><p>What I’m working on now</p><h2>GSE Fill Line Orifice</h2></div>
   <figure class="flow" id="flow">
     <div class="marks" aria-hidden="true"><span style="left:14%">M &lt; 1</span><span class="hi" style="left:30.9%">M = 1</span><span style="left:46%">M &gt; 1</span><span class="copv" style="left:79%">COPV</span></div>
     <canvas role="img" aria-label="Animated cross-section of a fill line. Gas moves slowly toward a plate with a small hole, squeezes through at the speed of sound, spreads into a fast cold jet, then swirls into a tank where it warms up."></canvas>
     <figcaption>
       <div class="pad panel"><label for="hole"><span>Orifice size</span><input id="hole" type="range" min="20" max="70" value="40" aria-valuetext="Medium"></label><button type="button" data-pause="flow">Pause</button><p>Blue is cold, orange is hot. Not to scale.</p></div>
-      <ul class="notes pad"><li><h2>Choking</h2><p>Gas hits the speed of sound in the hole, so the hole size and supply set the flow.</p></li><li><h2>Expansion</h2><p>Past the plate it goes supersonic and turns cold, until a shock slows it down.</p></li><li><h2>Heating</h2><p>Gas packing into the tank compresses what’s already there, and it heats up.</p></li></ul>
+      <ul class="notes pad"><li><h3>Choking</h3><p>Gas hits the speed of sound in the hole, so the hole size and supply set the flow.</p></li><li><h3>Expansion</h3><p>Past the plate it goes supersonic and turns cold, until a shock slows it down.</p></li><li><h3>Heating</h3><p>Gas packing into the tank compresses what’s already there, and it heats up.</p></li></ul>
     </figcaption>
   </figure>
-
-  <section class="pad now"><h2>Now</h2><p>Still working on the fill line orifice, and getting more involved in ground support equipment.</p></section>
 
   <section class="pad" id="projects">
     <h2>Projects</h2>

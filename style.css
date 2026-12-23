@@ -25,6 +25,9 @@ h3{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.02em}
 .photo{width:calc(var(--n)*1.68);aspect-ratio:1;border-radius:24%;padding:calc(var(--n)*.07);background:linear-gradient(145deg,#2d2e31,#1c1d1f);box-shadow:var(--up)}
 .photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:20%}
 .hero p{font-size:clamp(1.0625rem,1.4vw,1.3rem);line-height:1.45}
+.current{padding-top:clamp(2.25rem,3.6vw,3.5rem)}
+.current p{color:var(--soft);margin-bottom:.4rem}
+.current h2{font-size:clamp(1.75rem,3.1vw,2.75rem)}
 /* cutaway, molded out of the page */
 .flow{position:relative;--fh:clamp(15rem,31vw,30rem)}
 canvas{display:block;width:100%;height:var(--fh)}
@@ -46,8 +49,8 @@ button,.button{display:inline-block;font:400 1rem/1.2 "Funnel Sans",system-ui,sa
 button:active,.button:active{transform:translate(1px,2px);box-shadow:var(--in)}
 button:hover,.button:hover{background:linear-gradient(145deg,#36373b,#232426)}
 .notes{display:grid;grid-template-columns:minmax(0,28fr) minmax(0,33fr) minmax(0,34fr);column-gap:clamp(1.25rem,3vw,3rem)}
-.notes h2{display:flex;align-items:center;gap:.45em;font-size:clamp(1.5rem,2.4vw,2.1rem);margin-bottom:.5rem}
-.notes h2::before{content:"";flex:none;width:.62em;height:.62em;border-radius:50%;background:radial-gradient(circle at 34% 30%,color-mix(in oklab,var(--k) 62%,#fff),var(--k) 60%,color-mix(in oklab,var(--k) 86%,#000));box-shadow:2px 3px 5px rgba(0,0,0,.6)}
+.notes h3{display:flex;align-items:center;gap:.45em;font-size:clamp(1.5rem,2.4vw,2.1rem);margin-bottom:.5rem}
+.notes h3::before{content:"";flex:none;width:.62em;height:.62em;border-radius:50%;background:radial-gradient(circle at 34% 30%,color-mix(in oklab,var(--k) 62%,#fff),var(--k) 60%,color-mix(in oklab,var(--k) 86%,#000));box-shadow:2px 3px 5px rgba(0,0,0,.6)}
 .notes li:nth-child(1){--k:var(--yellow)}.notes li:nth-child(2){--k:var(--blue)}.notes li:nth-child(3){--k:var(--orange)}
 section{padding-top:clamp(5rem,10vw,9.5rem)}
 .lead{font-size:clamp(1.2rem,1.75vw,1.6rem);line-height:1.38;font-weight:300;letter-spacing:-.01em}
