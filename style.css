@@ -25,6 +25,7 @@ a:hover{color:var(--red)}
 
 /* Home */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 4rem;align-items:center;padding-block:2.5rem 5rem}
+.portrait{display:block;width:7.5rem;height:7.5rem;border-radius:50%;object-fit:cover;margin-bottom:1.75rem}
 .hero h1{font-size:clamp(2.9rem,7.2vw,5.25rem);letter-spacing:-.04em;line-height:.98}
 .hero p{font-size:1.2rem;line-height:1.5;margin-top:1.75rem;max-width:34ch}
 .orbits svg{display:block;width:100%;height:auto;overflow:visible}
