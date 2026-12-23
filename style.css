@@ -24,10 +24,20 @@ a:hover{color:var(--red)}
 .home-link{font-weight:600}
 
 /* Home */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 4rem;align-items:center;padding-block:2.5rem 5rem}
-.portrait{display:block;width:7.5rem;height:7.5rem;border-radius:50%;object-fit:cover;margin-bottom:1.75rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.25rem 4rem;align-items:end;padding-block:1.5rem 4.5rem}
+.portrait{display:block;width:7.5rem;height:7.5rem;border-radius:50%;object-fit:cover;margin-bottom:1.25rem}
 .hero h1{font-size:clamp(2.9rem,7.2vw,5.25rem);letter-spacing:-.04em;line-height:.98}
-.hero p{font-size:1.2rem;line-height:1.5;margin-top:1.75rem;max-width:34ch}
+.intro p{font-size:1.15rem;line-height:1.5}
+.intro p+p{margin-top:.9rem;font-size:1.0625rem;color:var(--soft)}
+.flow{grid-column:1/-1;--fh:clamp(13.5rem,28vw,20rem)}
+.flow canvas{display:block;width:100%;height:var(--fh)}
+.marks{position:relative;height:1.5rem;font-size:.9rem;font-weight:600}
+.marks span:not(:last-child){top:calc(.3*var(--fh) - .35rem)}
+.marks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.flow ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 2.5rem;margin-top:1.25rem}
+.flow b{color:var(--ink);font-weight:600}
+.flow figcaption>p{margin-top:1rem}
+.key{display:inline-block;width:4.5rem;height:.5rem;border-radius:1rem;margin-right:.6rem;background:linear-gradient(90deg,#46a6ff,#cdd6e0,#ff9238)}
 .orbits svg{display:block;width:100%;height:auto;overflow:visible}
 .ring{fill:none;stroke:var(--ring);stroke-width:1}
 .ring.g{stroke:var(--red);stroke-width:1.5}
@@ -53,6 +63,7 @@ section>h2{font-size:2rem}
 .project figure svg{display:block;width:100%;height:auto}
 .wrapwind{stroke:var(--ring)} .plate{fill:var(--red)} .note{fill:var(--soft)}
 .project figcaption{margin-top:.75rem}
+.project .facts{margin-top:1.75rem}
 .facts{border-top:1px solid var(--line)}
 .facts li{padding-block:.8rem;border-bottom:1px solid var(--line)}
 .facts span{display:block;color:var(--soft);font-size:.95rem}
@@ -81,14 +92,16 @@ footer a{display:inline-block;padding-block:.35rem}
 
 @media (max-width:48rem){
   .hero,.now,.project,.about,.cv section{grid-template-columns:minmax(0,1fr)}
-  .hero{padding-block:1.5rem 3.5rem}
+  .hero{padding-block:1rem 3rem}
+  .flow ul{grid-template-columns:minmax(0,1fr)}
+  .marks{font-size:.8rem}
   section{padding-block:3rem}
   .top nav{gap:1.4rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .orbit{animation-play-state:paused}
-  .orbits button{display:none}
+  [data-pause]{display:none}
 }
 @media print{
   :root{color-scheme:light;--ink:#16202e;--soft:#566273;--line:#d9dfe6;--paper:#fff;--red:#c5050c}

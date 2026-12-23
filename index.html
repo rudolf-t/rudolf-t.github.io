@@ -26,25 +26,22 @@
     <div>
       <img class="portrait" src="assets/rudolf-tseng.jpg" width="120" height="120" alt="Rudolf Tseng smiling in sunglasses, with the sea behind">
       <h1>Rudolf Tseng</h1>
-      <p>I’m an aerospace engineering freshman at the University of Wisconsin–Madison and a fluid systems engineer with the Wisconsin Space Program. Before that, I spent two years researching hidden exoplanets.</p>
     </div>
-    <figure class="orbits" id="orbits">
-      <svg viewBox="-240 -240 480 480" role="img" aria-label="Six planets circling the star Kepler-20, with Kepler-20g highlighted in red">
-        <circle class="ring" r="30.2"/>
-        <circle class="ring" r="42.2"/>
-        <circle class="ring" r="62.0"/>
-        <circle class="ring" r="91.8"/>
-        <circle class="ring g" r="135.1"/>
-        <circle class="ring" r="230.0"/>
-        <circle class="star" r="11"/>
-        <g class="orbit" style="--t:9.2s;--d:-1.0s"><circle class="planet" cx="30.2" r="4"/></g>
-        <g class="orbit" style="--t:15.2s;--d:-8.5s"><circle class="planet" cx="42.2" r="3"/></g>
-        <g class="orbit" style="--t:27.1s;--d:-23.4s"><circle class="planet" cx="62.0" r="5.5"/></g>
-        <g class="orbit" style="--t:48.9s;--d:-16.3s"><circle class="planet" cx="91.8" r="3"/></g>
-        <g class="orbit" style="--t:87.3s;--d:-8.5s"><circle class="planet g" cx="135.1" r="7"/></g>
-        <g class="orbit" style="--t:194.0s;--d:-115.9s"><circle class="planet" cx="230.0" r="5.5"/></g>
-      </svg>
-      <figcaption>The Kepler-20 system. Orbit sizes and speeds are to scale with each other; planet sizes are not. <b>Kepler-20g</b>, in red, was the subject of my 2025 research. <button type="button" id="pause">Pause</button></figcaption>
+    <div class="intro">
+      <p>I’m a fluid systems engineer with the Wisconsin Space Program and an aerospace engineering student at the University of Wisconsin–Madison. I work on the ground support equipment that gets a rocket ready to launch. Most recently, I sized the orifice that controls how fast we fill a high-pressure tank.</p>
+      <p>In high school I co-founded our FIRST Robotics (FRC) team and led its design, and I won first place in Engineering CAD at the New York State Science Olympiad.</p>
+    </div>
+    <figure class="flow" id="flow">
+      <div class="marks" aria-hidden="true"><span style="left:14%">M &lt; 1</span><span style="left:30.9%">M = 1</span><span style="left:44%">M &gt; 1</span><span style="left:80.7%">COPV</span></div>
+      <canvas role="img" aria-label="Animated cross-section of a fill line. Gas moves slowly toward a plate with a small hole, squeezes through at the speed of sound, spreads into a fast cold jet, then swirls into a tank where it warms up."></canvas>
+      <figcaption>
+        <ul>
+          <li><b>Choking.</b> The gas reaches the speed of sound (M&nbsp;=&nbsp;1) in the hole. Lowering the pressure downstream can’t pull more through, so the hole size and supply set the flow.</li>
+          <li><b>Expansion.</b> Past the plate the gas spreads out, goes supersonic and turns cold, until a shock slows it down.</li>
+          <li><b>Heating.</b> Gas packing into the COPV compresses what’s already there, and the temperature climbs.</li>
+        </ul>
+        <p><span class="key" aria-hidden="true"></span>Color shows gas temperature, cold to hot. Not to scale. <button type="button" data-pause="flow">Pause</button></p>
+      </figcaption>
     </figure>
   </div>
 
@@ -87,28 +84,50 @@
         <figcaption>Simplified layout of the fill line, not to scale.</figcaption>
       </figure>
     </article>
+  </section>
 
-    <!-- PROJECT 2. Add links to your papers or posters next to each title. -->
+  <section id="research">
+    <h2>Research</h2>
+
+    <!-- RESEARCH. Add links to your papers or posters next to each title. -->
     <article class="project">
       <div>
         <h3>Finding hidden exoplanets</h3>
         <p class="meta">Astrophysics research, December 2023 to 2026</p>
         <p>Many planets are found when they pass in front of their star and dim its light. Some never do. As a remote research intern with the University of Arizona during high school, I worked on predicting them by combining transit timing variations with orbital resonances.</p>
         <p>The papers and figures will go here.</p>
+        <ul class="facts">
+          <li>Validating Kepler-20g Using TTVs and Orbital Resonances: A Comparative Study with TESS for Hidden Exoplanets<span>2025</span></li>
+          <li>Integrating Time-Averaged Force and the Lomb-Scargle Periodogram for Non-Transiting Exoplanet Validation<span>2026</span></li>
+          <li>New York State Science &amp; Engineering Fair<span>State Finalist, Honorable Mention</span></li>
+          <li>Westchester Science &amp; Engineering Fair<span>3rd and 4th place in Physics and Astronomy, 2025 and 2026</span></li>
+        </ul>
       </div>
-      <ul class="facts">
-        <li>Validating Kepler-20g Using TTVs and Orbital Resonances: A Comparative Study with TESS for Hidden Exoplanets<span>2025</span></li>
-        <li>Integrating Time-Averaged Force and the Lomb-Scargle Periodogram for Non-Transiting Exoplanet Validation<span>2026</span></li>
-        <li>New York State Science &amp; Engineering Fair<span>State Finalist, Honorable Mention</span></li>
-        <li>Westchester Science &amp; Engineering Fair<span>3rd and 4th place in Physics and Astronomy, 2025 and 2026</span></li>
-      </ul>
+      <figure class="orbits" id="orbits">
+      <svg viewBox="-240 -240 480 480" role="img" aria-label="Six planets circling the star Kepler-20, with Kepler-20g highlighted in red">
+        <circle class="ring" r="30.2"/>
+        <circle class="ring" r="42.2"/>
+        <circle class="ring" r="62.0"/>
+        <circle class="ring" r="91.8"/>
+        <circle class="ring g" r="135.1"/>
+        <circle class="ring" r="230.0"/>
+        <circle class="star" r="11"/>
+        <g class="orbit" style="--t:9.2s;--d:-1.0s"><circle class="planet" cx="30.2" r="4"/></g>
+        <g class="orbit" style="--t:15.2s;--d:-8.5s"><circle class="planet" cx="42.2" r="3"/></g>
+        <g class="orbit" style="--t:27.1s;--d:-23.4s"><circle class="planet" cx="62.0" r="5.5"/></g>
+        <g class="orbit" style="--t:48.9s;--d:-16.3s"><circle class="planet" cx="91.8" r="3"/></g>
+        <g class="orbit" style="--t:87.3s;--d:-8.5s"><circle class="planet g" cx="135.1" r="7"/></g>
+        <g class="orbit" style="--t:194.0s;--d:-115.9s"><circle class="planet" cx="230.0" r="5.5"/></g>
+      </svg>
+      <figcaption>The Kepler-20 system. Orbit sizes and speeds are to scale with each other; planet sizes are not. <b>Kepler-20g</b>, in red, was the subject of my 2025 research. <button type="button" data-pause="orbits">Pause</button></figcaption>
+    </figure>
     </article>
   </section>
 
   <section id="about" class="about">
     <h2>About</h2>
     <div>
-      <p>I went to high school in Chappaqua, New York, where I co-founded our FIRST Robotics team, led its design and taught other members CAD. I also competed in Science Olympiad, where I won first place in Engineering CAD at the New York State competition.</p>
+      <p>I went to high school in Chappaqua, New York. On the robotics team I designed, 3D printed and built parts of the robot, and taught other members CAD. With Science Olympiad I also helped run invitationals for more than 20 middle schools and judged the Flight and Wind Power events.</p>
       <p>Away from engineering I’m an avid rock climber, and I like geography and maps. I speak English, and conversational Mandarin, Spanish and Hokkien.</p>
       <p><a href="cv.html">See my full CV</a></p>
     </div>
@@ -120,9 +139,11 @@
     <li><a href="https://www.linkedin.com/in/rudolf-t/">LinkedIn</a></li>
   </ul>
 </footer>
+<script src="flow.js"></script>
 <script>
-const b=document.getElementById('pause'),o=document.getElementById('orbits');
-b.onclick=()=>{b.textContent=o.classList.toggle('paused')?'Play':'Pause'};
+document.querySelectorAll('[data-pause]').forEach(b=>b.onclick=()=>{
+  b.textContent=document.getElementById(b.dataset.pause).classList.toggle('paused')?'Play':'Pause';
+});
 </script>
 </body>
 </html>
