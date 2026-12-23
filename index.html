@@ -4,145 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rudolf Tseng</title>
-<meta name="description" content="Rudolf Tseng, aerospace engineering student at the University of Wisconsin–Madison. Projects, research and CV.">
+<meta name="theme-color" content="#161718">
+<meta name="description" content="Aerospace engineering student at UW–Madison and fluid systems engineer with the Wisconsin Space Program.">
+<meta property="og:title" content="Rudolf Tseng">
+<meta property="og:description" content="Aerospace engineering student at UW–Madison and fluid systems engineer with the Wisconsin Space Program.">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..500&family=Funnel+Sans:wght@300..600&display=swap">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="wrap top">
-  <a class="home-link" href="index.html">Rudolf Tseng</a>
-  <nav aria-label="Main">
-    <a href="index.html#projects">Projects</a>
-    <a href="index.html#about">About</a>
-    <a href="cv.html">CV</a>
-  </nav>
-</div>
-<main id="main" class="wrap">
-  <div class="hero">
-    <div>
-      <img class="portrait" src="assets/rudolf-tseng.jpg" width="120" height="120" alt="Rudolf Tseng smiling in sunglasses, with the sea behind">
-      <h1>Rudolf Tseng</h1>
-    </div>
-    <div class="intro">
-      <p>I’m a fluid systems engineer with the Wisconsin Space Program and an aerospace engineering student at the University of Wisconsin–Madison. I work on the ground support equipment that gets a rocket ready to launch. Most recently, I sized the orifice that controls how fast we fill a high-pressure tank.</p>
-    </div>
-    <figure class="flow" id="flow">
-      <div class="marks" aria-hidden="true"><span style="left:14%">M &lt; 1</span><span style="left:30.9%">M = 1</span><span style="left:46%">M &gt; 1</span><span style="left:80.7%">COPV</span></div>
-      <canvas role="img" aria-label="Animated cross-section of a fill line. Gas moves slowly toward a plate with a small hole, squeezes through at the speed of sound, spreads into a fast cold jet, then swirls into a tank where it warms up."></canvas>
-      <figcaption>
-        <ul>
-          <li><b>Choking.</b> The gas reaches the speed of sound (M&nbsp;=&nbsp;1) in the hole. Lowering the pressure downstream can’t pull more through, so the hole size and supply set the flow.</li>
-          <li><b>Expansion.</b> Past the plate the gas spreads out, goes supersonic and turns cold, until a shock slows it down.</li>
-          <li><b>Heating.</b> Gas packing into the COPV compresses what’s already there, and the temperature climbs.</li>
-        </ul>
-        <p><span class="key" aria-hidden="true"></span>Color shows gas temperature, cold to hot. Not to scale. <button type="button" data-pause="flow">Pause</button></p>
-      </figcaption>
-    </figure>
+<div class="pad top"><a href="index.html">Rudolf Tseng</a><nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="cv.html">CV</a></nav></div>
+<main id="main">
+  <div class="pad hero">
+    <div class="photo"><img src="assets/rudolf-tseng.jpg" width="249" height="249" alt="Rudolf Tseng smiling in sunglasses, with the sea behind"></div>
+    <h1><span>Rudolf</span> <span>Tseng</span></h1>
+    <p>I’m a fluid systems engineer with the <a href="https://wisconsinspace.com/">Wisconsin Space Program</a> and an aerospace engineering student at <span class="nb">UW–Madison</span>. I work on the ground equipment that gets a rocket ready to launch.</p>
   </div>
+  <figure class="flow" id="flow">
+    <div class="marks" aria-hidden="true"><span style="left:14%">M &lt; 1</span><span class="hi" style="left:30.9%">M = 1</span><span style="left:46%">M &gt; 1</span><span class="copv" style="left:79%">COPV</span></div>
+    <canvas role="img" aria-label="Animated cross-section of a fill line. Gas moves slowly toward a plate with a small hole, squeezes through at the speed of sound, spreads into a fast cold jet, then swirls into a tank where it warms up."></canvas>
+    <figcaption>
+      <div class="pad panel"><label for="hole"><span>Orifice size</span><input id="hole" type="range" min="20" max="70" value="40" aria-valuetext="Medium"></label><button type="button" data-pause="flow">Pause</button><p>Blue is cold, orange is hot. Not to scale.</p></div>
+      <ul class="notes pad"><li><h2>Choking</h2><p>Gas hits the speed of sound in the hole, so the hole size and supply set the flow.</p></li><li><h2>Expansion</h2><p>Past the plate it goes supersonic and turns cold, until a shock slows it down.</p></li><li><h2>Heating</h2><p>Gas packing into the tank compresses what’s already there, and it heats up.</p></li></ul>
+    </figcaption>
+  </figure>
 
-  <section class="now">
-    <h2>Now</h2>
-    <p>I’m continuing work on the GSE fill line orifice and getting more involved in ground support equipment for the Wisconsin Space Program.</p>
-  </section>
+  <section class="pad now"><h2>Now</h2><p>Still working on the fill line orifice, and getting more involved in ground support equipment.</p></section>
 
-  <section id="projects">
+  <section class="pad" id="projects">
     <h2>Projects</h2>
-
-    <!-- PROJECT 1. Add plots from the EES model or photos here, for example:
-         <img src="assets/fill-sweep.png" alt="Describe the picture"> -->
-    <article class="project">
-      <div>
-        <h3>GSE Fill Line Orifice</h3>
-        <p class="meta">Wisconsin Space Program, October 2026 to now</p>
-        <p>I sized the orifice plate that controls gas flow from a K-bottle into the composite overwrapped pressure vessel (COPV) in our propulsion system.</p>
-        <p>Filling a COPV quickly compresses the gas and heats it. The gas inside has to stay below 80&nbsp;°C to protect the composite overwrap, but the fill still has to finish in a practical amount of time.</p>
-        <p>I built a thermodynamic fill model from first principles in Engineering Equation Solver (EES). It covers the K-bottle, gas heating in the COPV and fill time. Sweeping the orifice diameter shows how fill time trades against peak temperature, and that sets the hole size.</p>
+    <article>
+      <div class="title"><h3>GSE Fill Line Orifice</h3><p>Wisconsin Space Program, <span class="nb">October 2026 to now</span></p></div>
+      <figure class="rig"><svg viewBox="0 0 1200 450" role="img" aria-label="Gas flows from a K-bottle, through an orifice plate in the fill line, into a COPV.">
+        <defs>
+          <linearGradient id="v" x1="0" x2="1"><stop offset="0" stop-color="#2b2c2f"/><stop offset=".25" stop-color="#46474c"/><stop offset=".6" stop-color="#2a2b2e"/><stop offset="1" stop-color="#151617"/></linearGradient>
+          <linearGradient id="h" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#303135"/><stop offset=".22" stop-color="#46474c"/><stop offset=".6" stop-color="#2a2b2e"/><stop offset="1" stop-color="#151617"/></linearGradient>
+          <linearGradient id="y" x1="0" x2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#f0ae00"/></linearGradient>
+          <clipPath id="c"><rect x="650" y="50" width="500" height="320" rx="150"/></clipPath>
+        </defs>
+        <g class="up"><path d="M142 62H290Q330 62 330 102V170Q330 210 370 210H650" fill="none" stroke="#232427" stroke-width="30"/><path d="M142 58H290Q334 58 334 102V170Q334 206 370 206H650" fill="none" stroke="#3e3f44" stroke-width="16"/></g>
+        <g class="up"><rect x="104" y="42" width="52" height="44" rx="9" fill="url(#h)"/><rect x="82" y="20" width="96" height="26" rx="13" fill="url(#h)"/>
+          <path d="M44 380V172Q44 104 106 90V72H154V90Q216 104 216 172V380Q216 404 192 404H68Q44 404 44 380Z" fill="url(#v)"/></g>
+        <g class="up"><rect x="424" y="154" width="112" height="16" rx="8" fill="url(#h)"/><rect x="424" y="250" width="112" height="16" rx="8" fill="url(#h)"/><rect x="438" y="136" width="30" height="148" rx="10" fill="url(#v)"/><rect x="492" y="136" width="30" height="148" rx="10" fill="url(#v)"/></g>
+        <g class="up"><rect x="470" y="112" width="20" height="196" rx="8" fill="url(#y)"/></g>
+        <g class="up"><rect x="618" y="172" width="60" height="76" rx="14" fill="url(#h)"/><rect x="1130" y="180" width="46" height="60" rx="12" fill="url(#h)"/><rect x="650" y="50" width="500" height="320" rx="150" fill="url(#h)"/></g>
+        <g clip-path="url(#c)" fill="none" stroke-width="2.5"><g stroke="#54565c" opacity=".7" transform="translate(2 2.5)"><path d="M520 40L770 400M770 40L520 400"/><path d="M570 40L820 400M820 40L570 400"/><path d="M620 40L870 400M870 40L620 400"/><path d="M670 40L920 400M920 40L670 400"/><path d="M720 40L970 400M970 40L720 400"/><path d="M770 40L1020 400M1020 40L770 400"/><path d="M820 40L1070 400M1070 40L820 400"/><path d="M870 40L1120 400M1120 40L870 400"/><path d="M920 40L1170 400M1170 40L920 400"/><path d="M970 40L1220 400M1220 40L970 400"/><path d="M1020 40L1270 400M1270 40L1020 400"/><path d="M1070 40L1320 400M1320 40L1070 400"/><path d="M1120 40L1370 400M1370 40L1120 400"/><path d="M1170 40L1420 400M1420 40L1170 400"/><path d="M1220 40L1470 400M1470 40L1220 400"/></g><g stroke="#0e0f10"><path d="M520 40L770 400M770 40L520 400"/><path d="M570 40L820 400M820 40L570 400"/><path d="M620 40L870 400M870 40L620 400"/><path d="M670 40L920 400M920 40L670 400"/><path d="M720 40L970 400M970 40L720 400"/><path d="M770 40L1020 400M1020 40L770 400"/><path d="M820 40L1070 400M1070 40L820 400"/><path d="M870 40L1120 400M1120 40L870 400"/><path d="M920 40L1170 400M1170 40L920 400"/><path d="M970 40L1220 400M1220 40L970 400"/><path d="M1020 40L1270 400M1270 40L1020 400"/><path d="M1070 40L1320 400M1320 40L1070 400"/><path d="M1120 40L1370 400M1370 40L1120 400"/><path d="M1170 40L1420 400M1420 40L1170 400"/><path d="M1220 40L1470 400M1470 40L1220 400"/></g></g>
+        <g text-anchor="middle"><text x="130" y="442">K-bottle</text><text x="480" y="350">Orifice plate</text><text x="900" y="420">COPV</text></g>
+      </svg></figure>
+      <div class="story">
+        <p class="lead">I sized the orifice plate that controls how fast gas fills our composite-wrapped tank, the COPV.</p>
+        <div><b class="hot">80 °C</b><p>Fast filling heats the gas. It has to stay below this to protect the tank’s wrap.</p></div>
+        <div><b>EES</b><p>I built the fill model in Engineering Equation Solver, then swept hole sizes to trade fill time against heat.</p></div>
       </div>
-      <figure>
-        <svg viewBox="0 0 480 270" role="img" aria-label="Gas flows from a K-bottle, through an orifice plate in the fill line, into a COPV whose gas must stay below 80 degrees Celsius.">
-          <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
-            <path d="M40 226V84C40 64 62 64 62 50V38H78V50C78 64 100 64 100 84V226Z"/>
-            <path d="M78 44H190V135H322"/>
-            <rect x="322" y="85" width="140" height="100" rx="46"/>
-          </g>
-          <g class="wrapwind" stroke-width="1.5">
-            <path d="M352 88L388 182M374 86L410 184M396 86L432 182M432 88L396 182M410 86L374 184M388 88L352 182"/>
-          </g>
-          <path d="M250 113h9v17h-9zM250 140h9v17h-9z" class="plate"/>
-          <g class="label" fill="currentColor" font-size="16" text-anchor="middle">
-            <text x="70" y="252">K-bottle</text>
-            <text x="254" y="184" class="plate">Orifice</text>
-            <text x="392" y="212">COPV</text>
-            <text x="392" y="234" class="note">gas below 80 °C</text>
-          </g>
-        </svg>
-        <figcaption>Simplified layout of the fill line, not to scale.</figcaption>
-      </figure>
+      <details><summary>View more details</summary><div class="cells">
+        <div><h4>The system</h4><p>A K-bottle feeds the composite overwrapped pressure vessel (COPV) in our propulsion system. The orifice plate sits in the line between them.</p></div>
+        <div><h4>The tradeoff</h4><p>A bigger hole fills the tank faster but leaves the gas hotter. A smaller one keeps it cooler, but the fill still has to finish in a practical amount of time.</p></div>
+        <div><h4>The model</h4><p>I built it from first principles. It covers the K-bottle, gas heating in the COPV and fill time, and those results set the hole size.</p></div>
+      </div></details>
     </article>
   </section>
 
-  <section id="research">
+  <section class="pad" id="research">
     <h2>Research</h2>
-
-    <!-- RESEARCH. Add links to your papers or posters next to each title. -->
-    <article class="project">
-      <div>
-        <h3>Finding hidden exoplanets</h3>
-        <p class="meta">Astrophysics research, December 2023 to 2026</p>
-        <p>Many planets are found when they pass in front of their star and dim its light. Some never do. As a remote research intern with the University of Arizona during high school, I worked on predicting them by combining transit timing variations with orbital resonances.</p>
-        <p>The papers and figures will go here.</p>
-        <ul class="facts">
+    <article class="study">
+      <figure class="orbits" id="orbits"><div class="disc"><svg viewBox="-240 -240 480 480" role="img" aria-label="Six planets circling the star Kepler-20, with Kepler-20g highlighted in orange">
+        <defs><radialGradient id="ball" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e4e6ea"/><stop offset="1" stop-color="#9da1ab"/></radialGradient>
+        <radialGradient id="dark" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#e2e3e6"/><stop offset=".6" stop-color="#96989f"/><stop offset="1" stop-color="#4b4d53"/></radialGradient>
+        <radialGradient id="hot" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#ffc0a3"/><stop offset=".5" stop-color="#ff5a1f"/><stop offset="1" stop-color="#b93400"/></radialGradient></defs>
+        
+        <circle class="lip" cx="1.2" cy="1.8" r="30.2"/><circle class="ring" r="30.2"/>
+        <circle class="lip" cx="1.2" cy="1.8" r="42.2"/><circle class="ring" r="42.2"/>
+        <circle class="lip" cx="1.2" cy="1.8" r="62.0"/><circle class="ring" r="62.0"/>
+        <circle class="lip" cx="1.2" cy="1.8" r="91.8"/><circle class="ring" r="91.8"/>
+        <circle class="lip" cx="1.2" cy="1.8" r="135.1"/><circle class="ring g" r="135.1"/>
+        <circle class="lip" cx="1.2" cy="1.8" r="230.0"/><circle class="ring" r="230.0"/>
+        <circle class="star" r="17"/>
+        <g class="orbit" style="--t:9.2s;--d:-1.0s"><circle class="planet" cx="30.2" r="4"/></g>
+        <g class="orbit" style="--t:15.2s;--d:-8.5s"><circle class="planet" cx="42.2" r="3"/></g>
+        <g class="orbit" style="--t:27.1s;--d:-23.4s"><circle class="planet" cx="62.0" r="7"/></g>
+        <g class="orbit" style="--t:48.9s;--d:-16.3s"><circle class="planet" cx="91.8" r="3"/></g>
+        <g class="orbit" style="--t:87.3s;--d:-8.5s"><circle class="planet g" cx="135.1" r="11"/></g>
+        <g class="orbit" style="--t:194.0s;--d:-115.9s"><circle class="planet" cx="230.0" r="7.5"/></g>
+      </svg></div><figcaption><p>The Kepler-20 system. Orbits are to scale, planets are not. I studied Kepler-20g, in orange.</p><button type="button" data-pause="orbits">Pause</button></figcaption></figure>
+      <div><h3>Finding hidden exoplanets</h3><p>Astrophysics research, <span class="nb">December 2023 to 2026</span></p><p class="lead">Some planets never pass in front of their star. I worked on predicting them from transit timing and orbital resonances, as a remote intern with the University of Arizona.</p><details><summary>Papers and awards</summary><ul class="facts">
           <li>Validating Kepler-20g Using TTVs and Orbital Resonances: A Comparative Study with TESS for Hidden Exoplanets<span>2025</span></li>
           <li>Integrating Time-Averaged Force and the Lomb-Scargle Periodogram for Non-Transiting Exoplanet Validation<span>2026</span></li>
           <li>New York State Science &amp; Engineering Fair<span>State Finalist, Honorable Mention</span></li>
           <li>Westchester Science &amp; Engineering Fair<span>3rd and 4th place in Physics and Astronomy, 2025 and 2026</span></li>
-        </ul>
-      </div>
-      <figure class="orbits" id="orbits">
-      <svg viewBox="-240 -240 480 480" role="img" aria-label="Six planets circling the star Kepler-20, with Kepler-20g highlighted in red">
-        <circle class="ring" r="30.2"/>
-        <circle class="ring" r="42.2"/>
-        <circle class="ring" r="62.0"/>
-        <circle class="ring" r="91.8"/>
-        <circle class="ring g" r="135.1"/>
-        <circle class="ring" r="230.0"/>
-        <circle class="star" r="11"/>
-        <g class="orbit" style="--t:9.2s;--d:-1.0s"><circle class="planet" cx="30.2" r="4"/></g>
-        <g class="orbit" style="--t:15.2s;--d:-8.5s"><circle class="planet" cx="42.2" r="3"/></g>
-        <g class="orbit" style="--t:27.1s;--d:-23.4s"><circle class="planet" cx="62.0" r="5.5"/></g>
-        <g class="orbit" style="--t:48.9s;--d:-16.3s"><circle class="planet" cx="91.8" r="3"/></g>
-        <g class="orbit" style="--t:87.3s;--d:-8.5s"><circle class="planet g" cx="135.1" r="7"/></g>
-        <g class="orbit" style="--t:194.0s;--d:-115.9s"><circle class="planet" cx="230.0" r="5.5"/></g>
-      </svg>
-      <figcaption>The Kepler-20 system. Orbit sizes and speeds are to scale with each other; planet sizes are not. <b>Kepler-20g</b>, in red, was the subject of my 2025 research. <button type="button" data-pause="orbits">Pause</button></figcaption>
-    </figure>
+        </ul></details></div>
     </article>
   </section>
 
-  <section id="about" class="about">
-    <h2>About</h2>
-    <div>
-      <p>I went to high school in Chappaqua, New York, where I co-founded our FIRST Robotics (FRC) team and led its design. I designed, 3D printed and built parts of the robot, and taught other members CAD. In Science Olympiad I won first place in Engineering CAD at the New York State competition. I also helped run invitationals for more than 20 middle schools and judged the Flight and Wind Power events.</p>
-      <p>Away from engineering I’m an avid rock climber, and I like geography and maps. I speak English, and conversational Mandarin, Spanish and Hokkien.</p>
-      <p><a href="cv.html">See my full CV</a></p>
-    </div>
-  </section>
+  <section class="pad now" id="about"><h2>About</h2><p>Away from engineering I’m an avid rock climber, and I like geography and maps.</p></section>
 </main>
-<footer class="wrap">
-  <p>Get in touch</p>
-  <ul>
-    <li><a href="https://www.linkedin.com/in/rudolf-t/">LinkedIn</a></li>
-  </ul>
-</footer>
-<script src="flow.js"></script>
-<script>
-document.querySelectorAll('[data-pause]').forEach(b=>b.onclick=()=>{
-  b.textContent=document.getElementById(b.dataset.pause).classList.toggle('paused')?'Play':'Pause';
-});
-</script>
+<footer class="pad now"><h2>Links</h2><div class="keys"><a href="https://www.linkedin.com/in/rudolf-t/">LinkedIn</a><a class="gray" href="cv.html">CV</a></div></footer>
+<script src="flow.js?v=2"></script>
+<script src="fold.js?v=2"></script>
+<script>document.querySelectorAll('[data-pause]').forEach(b=>b.onclick=()=>{b.textContent=document.getElementById(b.dataset.pause).classList.toggle('paused')?'Play':'Pause'})</script>
 </body>
 </html>
