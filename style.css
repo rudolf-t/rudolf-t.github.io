@@ -31,7 +31,6 @@ h1,h2,h3,.home-link{font-family:"ChicagoFLF","B612",system-ui,sans-serif;font-we
 .portrait{display:block;width:7.5rem;height:7.5rem;border-radius:50%;object-fit:cover;margin-bottom:1.25rem}
 .hero h1{font-size:clamp(2.3rem,5.4vw,4.3rem);line-height:1.05}
 .intro p{font-size:1.15rem;line-height:1.5}
-.intro p+p{margin-top:.9rem;font-size:1.0625rem;color:var(--soft)}
 .flow{grid-column:1/-1;--fh:clamp(13.5rem,28vw,20rem)}
 .flow canvas{display:block;width:100%;height:var(--fh)}
 .marks,.label{font-weight:700}
