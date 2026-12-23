@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..500&family=Funnel+Sans:wght@300..600&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -56,12 +56,21 @@
       <div class="story">
         <p class="lead">I sized the orifice plate that controls how fast gas fills our composite-wrapped tank, the COPV.</p>
         <div><b class="hot">80 °C</b><p>Fast filling heats the gas. It has to stay below this to protect the tank’s wrap.</p></div>
-        <div><b>EES</b><p>I built the fill model in Engineering Equation Solver, then swept hole sizes to trade fill time against heat.</p></div>
+        <div><b>0.5 mm</b><p>The hole diameter so far, from sweeping sizes in a fill model I built in Engineering Equation Solver.</p></div>
+      </div>
+      <div class="results">
+        <div class="title"><h3>Model results so far</h3><p>For a 0.5 mm hole</p></div>
+        <div class="plots">
+          <figure><figcaption><h4>Flow through the orifice</h4><output></output></figcaption><div class="plot" id="plot-flow" data-label="Line chart. Flow holds near 4.3 grams per second until about 48 seconds, then falls to 1.5 at 94 seconds."></div></figure>
+          <figure><figcaption><h4>Pressure in the COPV</h4><output></output></figcaption><div class="plot" id="plot-pressure" data-label="Line chart. Tank pressure climbs steadily, then levels off near 14.4 megapascals at 100 seconds."></div></figure>
+        </div>
+        <p>While the hole is choked, flow barely changes. About 48 seconds in, the tank pressure gets high enough to end that, and the flow tapers off.</p>
+        <table class="sr"><caption>Model results for a 0.5 mm hole</caption><thead><tr><th scope="col">Time (s)</th><th scope="col">Flow (g/s)</th><th scope="col">COPV pressure (MPa)</th></tr></thead><tbody><tr><th scope="row">0</th><td>4.3</td><td>0.1</td></tr><tr><th scope="row">10</th><td>4.3</td><td>1.8</td></tr><tr><th scope="row">20</th><td>4.3</td><td>3.6</td></tr><tr><th scope="row">30</th><td>4.2</td><td>5.3</td></tr><tr><th scope="row">40</th><td>4.2</td><td>7.0</td></tr><tr><th scope="row">50</th><td>4.2</td><td>8.7</td></tr><tr><th scope="row">60</th><td>3.9</td><td>10.3</td></tr><tr><th scope="row">70</th><td>3.4</td><td>11.8</td></tr><tr><th scope="row">80</th><td>2.7</td><td>13.0</td></tr><tr><th scope="row">90</th><td>1.9</td><td>13.9</td></tr><tr><th scope="row">94</th><td>1.5</td><td>14.2</td></tr><tr><th scope="row">100</th><td>not plotted</td><td>14.4</td></tr></tbody></table>
       </div>
       <details><summary>View more details</summary><div class="cells">
         <div><h4>The system</h4><p>A K-bottle feeds the composite overwrapped pressure vessel (COPV) in our propulsion system. The orifice plate sits in the line between them.</p></div>
         <div><h4>The tradeoff</h4><p>A bigger hole fills the tank faster but leaves the gas hotter. A smaller one keeps it cooler, but the fill still has to finish in a practical amount of time.</p></div>
-        <div><h4>The model</h4><p>I built it from first principles. It covers the K-bottle, gas heating in the COPV and fill time, and those results set the hole size.</p></div>
+        <div><h4>The model</h4><p>I built it from first principles. It covers the K-bottle, gas heating in the COPV and fill time. I’m still working on it.</p></div>
       </div></details>
     </article>
   </section>
@@ -88,7 +97,7 @@
         <g class="orbit" style="--t:87.3s;--d:-8.5s"><circle class="planet g" cx="135.1" r="11"/></g>
         <g class="orbit" style="--t:194.0s;--d:-115.9s"><circle class="planet" cx="230.0" r="7.5"/></g>
       </svg></div><figcaption><p>The Kepler-20 system. Orbits are to scale, planets are not. I studied Kepler-20g, in orange.</p><button type="button" data-pause="orbits">Pause</button></figcaption></figure>
-      <div><h3>Finding hidden exoplanets</h3><p>Astrophysics research, <span class="nb">December 2023 to 2026</span></p><p class="lead">Some planets never transit in front of their star. I worked on predicting hidden exoplanets from transit timing and orbital resonances from observal planets, mentored by a professor from the University of Arizona.</p><details><summary>Papers and awards</summary><ul class="facts">
+      <div><h3>Finding hidden exoplanets</h3><p>Astrophysics research, <span class="nb">December 2023 to 2026</span></p><p class="lead">Some planets never transit in front of their star. I worked on predicting hidden exoplanets from transit timing and orbital resonances from observable planets, mentored by a professor from the University of Arizona.</p><details><summary>Papers and awards</summary><ul class="facts">
           <li>Validating Kepler-20g Using TTVs and Orbital Resonances: A Comparative Study with TESS for Hidden Exoplanets<span>2025</span></li>
           <li>Integrating Time-Averaged Force and the Lomb-Scargle Periodogram for Non-Transiting Exoplanet Validation<span>2026</span></li>
           <li>New York State Science &amp; Engineering Fair<span>State Finalist, Honorable Mention</span></li>
@@ -102,6 +111,7 @@
 <footer class="pad now"><h2>Links</h2><div class="keys"><a href="https://www.linkedin.com/in/rudolf-t/">LinkedIn</a><a class="gray" href="cv.html">CV</a></div></footer>
 <script src="flow.js?v=2"></script>
 <script src="fold.js?v=2"></script>
+<script src="plots.js?v=1"></script>
 <script>document.querySelectorAll('[data-pause]').forEach(b=>b.onclick=()=>{b.textContent=document.getElementById(b.dataset.pause).classList.toggle('paused')?'Play':'Pause'})</script>
 </body>
 </html>

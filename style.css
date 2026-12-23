@@ -68,6 +68,16 @@ section{padding-top:clamp(5rem,10vw,9.5rem)}
 .story b{display:block;font:300 clamp(3rem,4.6vw,4.4rem)/.9 "Funnel Display",sans-serif;letter-spacing:-.045em;white-space:nowrap;margin-bottom:1rem}
 .story .hot{color:#ff6b35}
 .story div p{color:var(--soft);max-width:28ch}
+.results{padding-top:clamp(3rem,6vw,5rem)}
+.results .title{margin:0 0 1.75rem}.results>p{color:var(--soft);margin-top:1.25rem}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem clamp(2rem,5vw,5rem)}
+.plots figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1rem;margin-bottom:.6rem}
+.plots h4{margin:0;font-weight:500;font-size:1.0625rem}
+.plots output{color:var(--soft);font-variant-numeric:tabular-nums}.plots output b{color:var(--ink);font-weight:500}
+.plot svg{display:block;width:100%;overflow:visible;touch-action:pan-y;cursor:crosshair}
+.plot text{font:400 14px "Funnel Sans",system-ui,sans-serif;fill:var(--soft);font-variant-numeric:tabular-nums}
+.plot .grid{stroke:#2c2d30}.plot .mark{stroke:#8a8c92;stroke-width:1.5;stroke-dasharray:6 4}.plot .cross{stroke:#d8d9dc}.plot .dot{stroke:var(--bg);stroke-width:2}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 details{margin-top:clamp(2rem,3.5vw,3rem)}
 summary{display:inline-flex;align-items:center;gap:.8rem;min-height:2.75rem;padding:.85rem 1.4rem;border-radius:1rem;background:linear-gradient(145deg,#2d2e31,#1c1d1f);box-shadow:var(--up);cursor:pointer;list-style:none;user-select:none;transition:box-shadow .3s}
 .fold{overflow:hidden}
@@ -126,10 +136,11 @@ footer a.gray:active{box-shadow:var(--in)}
   .disc{max-width:36rem;margin:auto}
 }
 @media (max-width:44rem){
-  .notes,.now,.cvfoot,.cv section,.cells,.facts li{grid-template-columns:minmax(0,1fr)}
+  .notes,.plots,.now,.cvfoot,.cv section,.cells,.facts li{grid-template-columns:minmax(0,1fr)}
   .notes{gap:1.75rem}.now{row-gap:1rem}.facts li{gap:.1rem}
   .hero{--n:15.6vw;column-gap:1.1rem}
   .panel label{flex:1 1 100%}
+  .story b{font-size:2.6rem}.story{column-gap:1.5rem}
   .panel{column-gap:1.25rem}.panel p{flex:1 1 0}
   .rig text{font-size:40px;transform:translateY(16px)}
   .rig svg{margin-block:1rem 1.75rem}
