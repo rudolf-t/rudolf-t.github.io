@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rudolf Tseng</title>
+<meta name="description" content="Rudolf Tseng, aerospace engineering student at the University of Wisconsin–Madison. Projects, research and CV.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap top">
+  <a class="home-link" href="index.html">Rudolf Tseng</a>
+  <nav aria-label="Main">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="cv.html">CV</a>
+  </nav>
+</div>
+<main id="main" class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Rudolf Tseng</h1>
+      <p>I’m an aerospace engineering freshman at the University of Wisconsin–Madison and a fluid systems engineer with the Wisconsin Space Program. Before that, I spent two years researching hidden exoplanets.</p>
+    </div>
+    <figure class="orbits" id="orbits">
+      <svg viewBox="-240 -240 480 480" role="img" aria-label="Six planets circling the star Kepler-20, with Kepler-20g highlighted in red">
+        <circle class="ring" r="30.2"/>
+        <circle class="ring" r="42.2"/>
+        <circle class="ring" r="62.0"/>
+        <circle class="ring" r="91.8"/>
+        <circle class="ring g" r="135.1"/>
+        <circle class="ring" r="230.0"/>
+        <circle class="star" r="11"/>
+        <g class="orbit" style="--t:9.2s;--d:-1.0s"><circle class="planet" cx="30.2" r="4"/></g>
+        <g class="orbit" style="--t:15.2s;--d:-8.5s"><circle class="planet" cx="42.2" r="3"/></g>
+        <g class="orbit" style="--t:27.1s;--d:-23.4s"><circle class="planet" cx="62.0" r="5.5"/></g>
+        <g class="orbit" style="--t:48.9s;--d:-16.3s"><circle class="planet" cx="91.8" r="3"/></g>
+        <g class="orbit" style="--t:87.3s;--d:-8.5s"><circle class="planet g" cx="135.1" r="7"/></g>
+        <g class="orbit" style="--t:194.0s;--d:-115.9s"><circle class="planet" cx="230.0" r="5.5"/></g>
+      </svg>
+      <figcaption>The Kepler-20 system. Orbit sizes and speeds are to scale with each other; planet sizes are not. <b>Kepler-20g</b>, in red, was the subject of my 2025 research. <button type="button" id="pause">Pause</button></figcaption>
+    </figure>
+  </div>
+
+  <section class="now">
+    <h2>Now</h2>
+    <p>I’m continuing work on the GSE fill line orifice and getting more involved in ground support equipment for the Wisconsin Space Program.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <!-- PROJECT 1. Add plots from the EES model or photos here, for example:
+         <img src="assets/fill-sweep.png" alt="Describe the picture"> -->
+    <article class="project">
+      <div>
+        <h3>GSE Fill Line Orifice</h3>
+        <p class="meta">Wisconsin Space Program, October 2026 to now</p>
+        <p>I sized the orifice plate that controls gas flow from a K-bottle into the composite overwrapped pressure vessel (COPV) in our propulsion system.</p>
+        <p>Filling a COPV quickly compresses the gas and heats it. The gas inside has to stay below 80&nbsp;°C to protect the composite overwrap, but the fill still has to finish in a practical amount of time.</p>
+        <p>I built a thermodynamic fill model from first principles in Engineering Equation Solver (EES). It covers the K-bottle, gas heating in the COPV and fill time. Sweeping the orifice diameter shows how fill time trades against peak temperature, and that sets the hole size.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 480 270" role="img" aria-label="Gas flows from a K-bottle, through an orifice plate in the fill line, into a COPV whose gas must stay below 80 degrees Celsius.">
+          <g fill="none" stroke="#16202e" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M40 226V84C40 64 62 64 62 50V38H78V50C78 64 100 64 100 84V226Z"/>
+            <path d="M78 44H190V135H322"/>
+            <rect x="322" y="85" width="140" height="100" rx="46"/>
+          </g>
+          <g stroke="#c3ccd6" stroke-width="1.5">
+            <path d="M352 88L388 182M374 86L410 184M396 86L432 182M432 88L396 182M410 86L374 184M388 88L352 182"/>
+          </g>
+          <path d="M250 113h9v17h-9zM250 140h9v17h-9z" fill="#c5050c"/>
+          <g fill="#16202e" font-family="Schibsted Grotesk,system-ui,sans-serif" font-size="16" text-anchor="middle">
+            <text x="70" y="252">K-bottle</text>
+            <text x="254" y="184" fill="#c5050c" font-weight="600">Orifice</text>
+            <text x="392" y="212">COPV</text>
+            <text x="392" y="234" fill="#566273">gas below 80 °C</text>
+          </g>
+        </svg>
+        <figcaption>Simplified layout of the fill line, not to scale.</figcaption>
+      </figure>
+    </article>
+
+    <!-- PROJECT 2. Add links to your papers or posters next to each title. -->
+    <article class="project">
+      <div>
+        <h3>Finding hidden exoplanets</h3>
+        <p class="meta">Astrophysics research, December 2023 to 2026</p>
+        <p>Many planets are found when they pass in front of their star and dim its light. Some never do. As a remote research intern with the University of Arizona during high school, I worked on predicting them by combining transit timing variations with orbital resonances.</p>
+        <p>The papers and figures will go here.</p>
+      </div>
+      <ul class="facts">
+        <li>Validating Kepler-20g Using TTVs and Orbital Resonances: A Comparative Study with TESS for Hidden Exoplanets<span>2025</span></li>
+        <li>Integrating Time-Averaged Force and the Lomb-Scargle Periodogram for Non-Transiting Exoplanet Validation<span>2026</span></li>
+        <li>New York State Science &amp; Engineering Fair<span>State Finalist, Honorable Mention</span></li>
+        <li>Westchester Science &amp; Engineering Fair<span>3rd and 4th place in Physics and Astronomy, 2025 and 2026</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div>
+      <p>I went to high school in Chappaqua, New York, where I co-founded our FIRST Robotics team, led its design and taught other members CAD. I also competed in Science Olympiad, where I won first place in Engineering CAD at the New York State competition.</p>
+      <p>Away from engineering I’m an avid rock climber, and I like geography and maps. I speak English, and conversational Mandarin, Spanish and Hokkien.</p>
+      <p><a href="cv.html">See my full CV</a></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Get in touch</p>
+  <ul>
+    <li><a href="https://www.linkedin.com/in/rudolf-t/">LinkedIn</a></li>
+  </ul>
+</footer>
+<script>
+const b=document.getElementById('pause'),o=document.getElementById('orbits');
+b.onclick=()=>{b.textContent=o.classList.toggle('paused')?'Play':'Pause'};
+</script>
+</body>
+</html>
