@@ -1,6 +1,6 @@
 :root{
-  color-scheme:light;
-  --ink:#16202e; --soft:#566273; --line:#d9dfe6; --paper:#fff; --red:#c5050c;
+  color-scheme:dark;
+  --ink:#e8edf3; --soft:#9ba8b7; --line:#263140; --ring:#3b495b; --paper:#0d131c; --red:#ff5f57;
   --wide:68rem; --gutter:clamp(1.25rem,5vw,3rem);
 }
 *{box-sizing:border-box}
@@ -15,7 +15,7 @@ a:hover{color:var(--red)}
 :focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:2px}
 .wrap{max-width:calc(var(--wide) + 2*var(--gutter));margin:auto;padding-inline:var(--gutter)}
 .skip{position:absolute;left:-99rem}
-.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:2}
+.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:2}
 
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;padding-block:1.25rem}
 .top a{text-decoration:none;display:inline-block;padding-block:.5rem}
@@ -28,7 +28,7 @@ a:hover{color:var(--red)}
 .hero h1{font-size:clamp(2.9rem,7.2vw,5.25rem);letter-spacing:-.04em;line-height:.98}
 .hero p{font-size:1.2rem;line-height:1.5;margin-top:1.75rem;max-width:34ch}
 .orbits svg{display:block;width:100%;height:auto;overflow:visible}
-.ring{fill:none;stroke:#c3ccd6;stroke-width:1}
+.ring{fill:none;stroke:var(--ring);stroke-width:1}
 .ring.g{stroke:var(--red);stroke-width:1.5}
 .planet{fill:var(--ink)} .planet.g{fill:var(--red)}
 .star{fill:#f2b632}
@@ -50,6 +50,7 @@ section>h2{font-size:2rem}
 .project .meta{color:var(--soft);margin-top:.5rem}
 .project p+p,.project .meta+p{margin-top:1rem}
 .project figure svg{display:block;width:100%;height:auto}
+.wrapwind{stroke:var(--ring)} .plate{fill:var(--red)} .note{fill:var(--soft)}
 .project figcaption{margin-top:.75rem}
 .facts{border-top:1px solid var(--line)}
 .facts li{padding-block:.8rem;border-bottom:1px solid var(--line)}
@@ -66,8 +67,8 @@ footer a{display:inline-block;padding-block:.35rem}
 .cv header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 2rem;margin-bottom:3rem}
 .cv h1{font-size:clamp(2.4rem,6vw,3.5rem);letter-spacing:-.035em}
 .cv header p{margin-top:.75rem;color:var(--soft)}
-.button{background:var(--ink);color:#fff;text-decoration:none;padding:.7rem 1.2rem;border-radius:4px}
-.button:hover{background:var(--red);color:#fff}
+.button{background:var(--ink);color:var(--paper);text-decoration:none;padding:.7rem 1.2rem;border-radius:4px}
+.button:hover{background:var(--red);color:var(--paper)}
 .cv section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:1rem 3rem;padding-block:2rem}
 .cv section>h2{font-size:1.2rem}
 .entry+.entry{margin-top:1.75rem}
@@ -89,6 +90,7 @@ footer a{display:inline-block;padding-block:.35rem}
   .orbits button{display:none}
 }
 @media print{
+  :root{color-scheme:light;--ink:#16202e;--soft:#566273;--line:#d9dfe6;--paper:#fff;--red:#c5050c}
   @page{size:letter;margin:.6in .7in}
   body{font-size:9.6pt;line-height:1.42}
   .top,footer,.button,.skip{display:none}
