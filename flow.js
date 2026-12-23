@@ -129,7 +129,7 @@
   let seen = false, last = 0;
   const loop = now => {
     if (!seen) return;
-    if (!fig.classList.contains('paused')) { step(Math.min(.04, (now - last) / 1000)); draw(); }
+    if (!fig.classList.contains('paused')) { step(Math.max(0, Math.min(.04, (now - last) / 1000))); draw(); }
     last = now; requestAnimationFrame(loop);
   };
   new IntersectionObserver(([e]) => {
